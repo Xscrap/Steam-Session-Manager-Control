@@ -1,7 +1,7 @@
 {
     "control_version": 1,
     "app_enabled": true,
-    "required_version": "1.0.0",
+    "required_version": "1.1.0",
     "update_url": "https://legacys.ct.ws/",
     "messages": {
         "disabled": "Steam Session Manager has been permanently disabled by its publisher. If you believe this is a mistake, please contact support.",
